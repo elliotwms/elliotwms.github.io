@@ -20,7 +20,7 @@ Elliot
   * [Underworld Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-underworld-expansion) - $7
   * [Marauders Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-marauders-expansion) - $6
   * [Homeland Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-homeland-expansion) - $9
-* [Regicide Legacy](https://boardgamegeek.com/boardgame/412963/regicide-legacy)
+* [Regicide Legacy](https://badgersfrommars.com/en-gb/products/regicide-legacy-preorder) - £65
 * [Moon Colony Bloodbath](https://www.asmodee.co.uk/products/rggrio647-moon-colony-bloodbath) - £50
 * Theremin
   * Moog Theremini ([~£340 on Amazon](https://amzn.eu/d/2GajYHW)),
