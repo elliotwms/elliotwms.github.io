@@ -21,6 +21,7 @@ Elliot
   * [Marauders Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-marauders-expansion) - $6
   * [Homeland Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-homeland-expansion) - $9
 * [Regicide Legacy](https://boardgamegeek.com/boardgame/412963/regicide-legacy)
+* [Moon Colony Bloodbath](https://www.asmodee.co.uk/products/rggrio647-moon-colony-bloodbath) - £50
 * Theremin
   * Moog Theremini ([~£340 on Amazon](https://amzn.eu/d/2GajYHW)),
   * or the Etherwave if you can find one somewhere (there's [a listing on Reverb](https://reverb.com/uk/p/moog-etherwave-standard-theremin?utm_source=rev-ios-app&utm_medium=ios-share&utm_campaign=csp&utm_content=2492) for £525! 😬)
