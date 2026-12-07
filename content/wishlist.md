@@ -20,15 +20,17 @@ Elliot
   * [Underworld Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-underworld-expansion) - $7
   * [Marauders Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-marauders-expansion) - $6
   * [Homeland Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-homeland-expansion) - $9
+* [Moon Colony Bloodbath](https://travellingman.com/products/moon-colony-bloodbath) board game - ~£40
+* Regicide, either:
+  * [the original](https://badgersfrommars.com/en-gb/products/regicide-2nd-edition) (any colour) - £12
+  * or [Regicide Legacy](https://badgersfrommars.com/en-gb/products/regicide-legacy-preorder) - £65
+* [Ecowitt Wittboy weather station (GW2001)](https://shop.ecowitt.com/en-gb/products/wittboy-gw2001?variant=50818104000674) - ~£200 (make sure it's the 868MHz UK version or they'll put me in jail)
+* [TRMNL X](https://shop.trmnl.com/collections/devices/products/trmnl-x?variant=51682232009009) e-ink display - £177
+* [Brompton Cafe Lock](https://www.brompton.com/p/1783/cafe-lock?Colour=Black) in black - £75
+* [Playdate](https://play.date) - $199
 * Theremin
   * Moog Theremini ([~£340 on Amazon](https://amzn.eu/d/2GajYHW)),
   * or the Etherwave if you can find one somewhere (there's [a listing on Reverb](https://reverb.com/uk/p/moog-etherwave-standard-theremin?utm_source=rev-ios-app&utm_medium=ios-share&utm_campaign=csp&utm_content=2492) for £525! 😬)
-* [Playdate](https://play.date) - $199
-* [Ecowitt Wittboy weather station (GW2001)](https://shop.ecowitt.com/en-gb/products/wittboy-gw2001?variant=50818104000674) - ~£200 (make sure it's the 868MHz UK version or they'll put me in jail)
-* [TRMNL X](https://shop.trmnl.com/collections/devices/products/trmnl-x?variant=51682232009009) e-ink display - £177
-* [Xteink X3](https://www.xteink.com/products/xteink-x3) magnetic e-reader - $79
-* [Brompton Cafe Lock](https://www.brompton.com/p/1783/cafe-lock?Colour=Black) in black - £75
-* [Moon Colony Bloodbath](https://travellingman.com/products/moon-colony-bloodbath) board game - ~£40
 
 ### Books & Magazines
 * A subscription to [Senet magazine](https://senetmagazine.com)
