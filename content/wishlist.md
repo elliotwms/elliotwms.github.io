@@ -21,8 +21,9 @@ Elliot
   * [Marauders Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-marauders-expansion) - $6
   * [Homeland Expansion](https://boardgamegeekstore.com/products/geekup-bag-set-root-homeland-expansion) - $9
 * [Moon Colony Bloodbath](https://travellingman.com/products/moon-colony-bloodbath) board game - ~£40
-* [Regicide](https://www.chaoscards.co.uk/prod/all-board-games/regicide-red) (the original, any colour) - ~£15
-* [Regicide Legacy](https://badgersfrommars.com/en-gb/products/regicide-legacy-preorder) - £65
+* Regicide, either:
+  * [the original](https://badgersfrommars.com/en-gb/products/regicide-2nd-edition) (any colour) - £12
+  * or [Regicide Legacy](https://badgersfrommars.com/en-gb/products/regicide-legacy-preorder) - £65
 * [Ecowitt Wittboy weather station (GW2001)](https://shop.ecowitt.com/en-gb/products/wittboy-gw2001?variant=50818104000674) - ~£200 (make sure it's the 868MHz UK version or they'll put me in jail)
 * [TRMNL X](https://shop.trmnl.com/collections/devices/products/trmnl-x?variant=51682232009009) e-ink display - £177
 * [Xteink X3](https://www.xteink.com/products/xteink-x3) magnetic e-reader - $79
